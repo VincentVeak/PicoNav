@@ -321,7 +321,7 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
       var h = card.history[i];
       if (cmpVer(h.version, ver) <= 0 && (!best || cmpVer(h.version, best.version) > 0)) best = h;
     }
-    return best;
+    return best || card.history[card.history.length - 1];
   }
   function esc(s){ return (s==null?'':String(s)).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
 
@@ -330,7 +330,6 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
     var out = [];
     DATA.cards.forEach(function(c){
       var h = resolve(c, VERSION);
-      if (!h) return;
       if (ASPECT !== 'all' && (h.aspect||'') !== ASPECT) return;
       var hay = (c.name + ' ' + (h.description||'') + ' ' + ((h.tags||[]).join(' '))).toLowerCase();
       if (q && hay.indexOf(q) < 0) return;
@@ -365,7 +364,7 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
         '<td>' + esc((h.tags||[]).join(', ')) + '</td>' +
         '</tr>';
     }).join('');
-    document.getElementById('total-cards').textContent = DATA.cards.filter(function(c){ return resolve(c, VERSION); }).length;
+    document.getElementById('total-cards').textContent = DATA.cards.length;
     document.getElementById('showing-cards').textContent = list.length;
   }
 
