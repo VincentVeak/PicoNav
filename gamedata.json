@@ -1337,7 +1337,7 @@
             "Wind",
             "Burst Damage"
           ],
-          "description": "Deals +2x damage per speed stage of the user, then resets the user's speed to 0. At negative speed it deals no damage and heals the opponent 10% of max HP per negative stage"
+          "description": "Damage increases by 2x for each speed stage you have, then your speed stage resets to 0."
         }
       ]
     },
