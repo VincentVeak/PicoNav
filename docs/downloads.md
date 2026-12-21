@@ -10,7 +10,7 @@ order: 6
 
 ## PicoNav Firmware
 
-- [PicoNav Firmware v2.1 (Beta)](https://github.com/VincentVeak/PicoNav/releases/tag/v2.1) - The easiest way to install it is with PNUT: open the firmware section and pick the **Beta** channel.
+- [PicoNav Firmware v2.1.1 (Beta)](https://github.com/VincentVeak/PicoNav/releases/tag/v2.1.1) - The easiest way to install it is with PNUT: open the firmware section and pick the **Beta** channel.
 
 ## PicoNav Update Tool (PNUT)
 

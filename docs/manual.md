@@ -8,7 +8,7 @@ order: 2
 
 # PicoNav User Manual
 
-Complete guide to using your PicoNav device. Up to date with firmware v2.1.
+Complete guide to using your PicoNav device. Up to date with firmware v2.1.1.
 
 ## Table of Contents
 
