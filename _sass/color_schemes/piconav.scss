@@ -1,38 +1,23 @@
-// PicoNav Custom Color Scheme for Just the Docs
-// Based on dark theme with PicoNav colors
+// PicoNav color scheme for Just the Docs
+// Light by default. Dark mode and the finer styling live in assets/css/piconav.css
 
-@import "./color_schemes/dark";
-
-// PicoNav Color Palette
-$pink: #FF7573;
 $cream: #E6EBC5;
-$peach: #FFCE94;
+$pink: #FF7573;
 $teal: #00313A;
-$bg: #141B1C;
+$paper: #F7F8EA;
 
-// Override link colors (replace blue with pink)
-$link-color: $pink;
+$link-color: #B23A3C;
 $btn-primary-color: $pink;
 
-// Override body colors (replace white with cream)
-$body-text-color: $cream;
-$body-heading-color: $cream;
+$body-text-color: $teal;
+$body-heading-color: $teal;
 
-// Keep dark background
-$body-background-color: $bg;
-$sidebar-color: darken($bg, 2%);
-//$body-background-color: $teal;
-//$sidebar-color: darken($teal, 5%);
+$body-background-color: $paper;
+$sidebar-color: $cream;
 
-// Navigation colors
-$nav-child-link-color: $cream;
-$search-background-color: darken($teal, 5%);
+$nav-child-link-color: $teal;
+$search-background-color: #FFFFFF;
 
-// Button colors
-$btn-primary-color: $pink;
+$border-color: #D3DAB4;
 
-// Border colors
-$border-color: rgba($pink, 0.3);
-
-// Code blocks
-$code-background-color: darken($teal, 5%);
+$code-background-color: #EEF1D8;

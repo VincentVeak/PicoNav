@@ -58,16 +58,16 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
   width: 100%;
   padding: 0.75rem 1rem;
   font-size: 1rem;
-  border: 2px solid #FF7573;
+  border: 1px solid var(--pn-line);
   border-radius: 25px;
-  background-color: #1f2a2b;
-  color: #E6EBC5;
+  background-color: var(--pn-card);
+  color: var(--pn-text);
   margin-bottom: 1rem;
   font-family: 'Comfortaa', sans-serif;
 }
 
 .card-search::placeholder {
-  color: rgba(230, 235, 197, 0.5);
+  color: var(--pn-muted);
 }
 
 .filter-buttons {
@@ -78,9 +78,9 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
 
 .filter-btn {
   padding: 0.25rem 1rem;
-  border: 2px solid #FF7573;
-  background-color: rgba(0, 31, 37, 0.5);
-  color: #E6EBC5;
+  border: 1px solid var(--pn-line);
+  background-color: var(--pn-field);
+  color: var(--pn-text);
   border-radius: 45px;
   cursor: pointer;
   font-family: 'Comfortaa', sans-serif;
@@ -89,21 +89,20 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
 }
 
 .filter-btn:hover {
-  background-color: #FF7573;
-  color: #00313A;
-  transform: translateY(-2px);
+  background-color: var(--pn-action);
+  color: var(--pn-teal);
 }
 
 .filter-btn.active {
-  background-color: #FF7573;
-  color: #00313A;
+  background-color: var(--pn-action);
+  color: var(--pn-teal);
 }
 
 /* Stats Box */
 .stats-box {
-  background-color: #1f2a2b;
-  color: #E6EBC5;
-  border: 2px solid #FF7573;
+  background-color: var(--pn-card);
+  color: var(--pn-text);
+  border: 1px solid var(--pn-line);
   border-radius: 45px;
   padding: 1rem;
   margin: 1rem 0;
@@ -116,7 +115,7 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
   max-width: 100%;
   border-collapse: separate;
   border-spacing: 0;
-  border: 1px solid rgba(255, 117, 115, 0.3);
+  border: 1px solid var(--pn-line);
   border-radius: 12px;
   margin: 2rem 0;
   font-size: 0.75rem;
@@ -129,8 +128,8 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
 .card-table tbody tr:last-child td:last-child { border-bottom-right-radius: 11px; }
 
 .card-table thead th {
-  background-color: #FF7573;
-  color: #00313A;
+  background-color: var(--pn-action);
+  color: var(--pn-teal);
   padding: 0.5rem 0.35rem;
   text-align: left;
   font-weight: 600;
@@ -156,7 +155,7 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
 }
 
 .card-table thead th.sortable:hover {
-  background-color: #E6EBC5;
+  background-color: var(--pn-action-hover);
 }
 
 .sort-arrow {
@@ -174,7 +173,7 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
 }
 
 .card-table tbody td {
-  border-bottom: 1px solid rgba(255, 117, 115, 0.2);
+  border-bottom: 1px solid var(--pn-line);
 }
 
 .card-table tbody tr:last-child td {
@@ -182,12 +181,12 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
 }
 
 .card-table tbody tr:hover {
-  background-color: rgba(255, 117, 115, 0.1);
+  background-color: var(--pn-row);
 }
 
 .card-table tbody td {
   padding: 0.5rem 0.35rem;
-  color: #E6EBC5;
+  color: var(--pn-text);
   vertical-align: middle;
   font-size: 0.75rem;
   line-height: 1.3;
@@ -210,7 +209,7 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
 
 .aspect-fire {
   background-color: #FF5A33;
-  color: white;
+  color: var(--pn-teal);
   padding: 0.2rem 0.5rem;
   border-radius: 25px;
   font-size: 0.7rem;
@@ -221,7 +220,7 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
 
 .aspect-earth {
   background-color: #4CAF50;
-  color: white;
+  color: var(--pn-teal);
   padding: 0.2rem 0.5rem;
   border-radius: 25px;
   font-size: 0.7rem;
@@ -232,7 +231,7 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
 
 .aspect-water {
   background-color: #29A8E0;
-  color: white;
+  color: var(--pn-teal);
   padding: 0.2rem 0.5rem;
   border-radius: 25px;
   font-size: 0.7rem;
@@ -242,8 +241,8 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
 }
 
 .aspect-wind {
-  background-color: #9370DB;
-  color: white;
+  background-color: #B98BFF;
+  color: var(--pn-teal);
   padding: 0.2rem 0.5rem;
   border-radius: 25px;
   font-size: 0.7rem;
@@ -253,8 +252,8 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
 }
 
 .aspect-neutral {
-  background-color: #808080;
-  color: white;
+  background-color: #A9B5B0;
+  color: var(--pn-teal);
   padding: 0.2rem 0.5rem;
   border-radius: 25px;
   font-size: 0.7rem;
@@ -265,7 +264,7 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
 
 .aspect-lightning {
   background-color: #ffd700;
-  color: #00313A;
+  color: var(--pn-teal);
   padding: 0.2rem 0.5rem;
   border-radius: 25px;
   font-size: 0.7rem;
@@ -275,8 +274,8 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
 }
 
 .aspect-nature {
-  background-color: #228b22;
-  color: white;
+  background-color: #5DBB63;
+  color: var(--pn-teal);
   padding: 0.2rem 0.5rem;
   border-radius: 25px;
   font-size: 0.7rem;
@@ -287,7 +286,7 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
 
 .aspect-steam {
   background-color: #e0e0e0;
-  color: #00313A;
+  color: var(--pn-teal);
   padding: 0.2rem 0.5rem;
   border-radius: 25px;
   font-size: 0.7rem;
@@ -301,7 +300,7 @@ Complete reference for all cards in PicoNav. Pick a game version to see stats as
   display: none !important;
 }
 .version-control { margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
-.version-select { padding: 0.4rem 0.75rem; border: 2px solid #FF7573; border-radius: 25px; background-color: #1f2a2b; color: #E6EBC5; font-family: 'Comfortaa', sans-serif; font-weight: 600; cursor: pointer; }
+.version-select { padding: 0.4rem 0.75rem; border: 1px solid var(--pn-line); border-radius: 25px; background-color: var(--pn-card); color: var(--pn-text); font-family: 'Comfortaa', sans-serif; font-weight: 600; cursor: pointer; }
 </style>
 
 <script>

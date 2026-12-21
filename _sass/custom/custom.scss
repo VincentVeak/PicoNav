@@ -1,5 +1,5 @@
 // Import Comfortaa font from Google Fonts
-@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&display=swap');
 
 // Override the default fonts
 body {
@@ -30,7 +30,7 @@ code, pre, .highlight {
 // Update & blog posts (pages using layout: update)
 .main-content .update-post {
   strong {
-    color: #FF7573;
+    color: var(--pn-link);
   }
   h2 {
     font-size: 1.75rem;

@@ -1,0 +1,9 @@
+{%- if site.footer_content -%}
+  <p class="text-small mb-0">{{ site.footer_content }}</p>
+{%- endif -%}
+{%- unless page.layout == 'home' -%}
+<div class="pn-foot" aria-hidden="true">
+  <div class="pn-crowd"><i class="pn-p" style="background-image:url({{ '/assets/images/brand/idle_frog.png' | relative_url }})"></i><i class="pn-p" style="background-image:url({{ '/assets/images/brand/idle_ears.png' | relative_url }})"></i><i class="pn-p" style="background-image:url({{ '/assets/images/brand/idle_balloon.png' | relative_url }})"></i><i class="pn-p" style="background-image:url({{ '/assets/images/brand/idle_teacup.png' | relative_url }})"></i></div>
+  <div class="pn-floor"></div>
+</div>
+{%- endunless -%}

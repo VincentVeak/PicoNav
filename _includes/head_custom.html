@@ -1,0 +1,10 @@
+<link rel="stylesheet" href="{{ '/assets/css/piconav.css' | relative_url }}">
+<script>
+  /* Set the saved theme before the page paints. Light is the default. */
+  (function () {
+    var t = 'light';
+    try { t = localStorage.getItem('pn-theme') || 'light'; } catch (e) {}
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+<script defer src="{{ '/assets/js/pn-motion.js' | relative_url }}"></script>

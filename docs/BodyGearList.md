@@ -65,22 +65,22 @@ Complete reference for all body gear in PicoNav. Click column headers to sort, o
 
 <style>
 .filter-controls { margin: 2rem 0; }
-.card-search { width: 100%; padding: 0.75rem 1rem; font-size: 1rem; border: 2px solid #FF7573; border-radius: 25px; background-color: #1f2a2b; color: #E6EBC5; margin-bottom: 1rem; font-family: 'Comfortaa', sans-serif; }
-.card-search::placeholder { color: rgba(230, 235, 197, 0.5); }
-.stats-box { background-color: #1f2a2b; color: #E6EBC5; border: 2px solid #FF7573; border-radius: 45px; padding: 1rem; margin: 1rem 0; text-align: center; }
+.card-search { width: 100%; padding: 0.75rem 1rem; font-size: 1rem; border: 1px solid var(--pn-line); border-radius: 25px; background-color: var(--pn-card); color: var(--pn-text); margin-bottom: 1rem; font-family: 'Comfortaa', sans-serif; }
+.card-search::placeholder { color: var(--pn-muted); }
+.stats-box { background-color: var(--pn-card); color: var(--pn-text); border: 1px solid var(--pn-line); border-radius: 45px; padding: 1rem; margin: 1rem 0; text-align: center; }
 .card-table { width: 100%; max-width: 100%; border-collapse: collapse; margin: 2rem 0; font-size: 0.85rem; table-layout: fixed; }
-.card-table thead th { background-color: #FF7573; color: #00313A; padding: 0.75rem; text-align: left; font-weight: 600; position: sticky; top: 0; z-index: 10; }
+.card-table thead th { background-color: var(--pn-action); color: var(--pn-teal); padding: 0.75rem; text-align: left; font-weight: 600; position: sticky; top: 0; z-index: 10; }
 .card-table thead th:nth-child(1) { width: 80px; }
 .card-table thead th:nth-child(2) { width: 60px; }
 .card-table thead th:nth-child(3) { width: 30%; }
 .card-table thead th:nth-child(4) { width: 40%; }
 .card-table thead th.sortable { cursor: pointer; user-select: none; }
-.card-table thead th.sortable:hover { background-color: #E6EBC5; }
+.card-table thead th.sortable:hover { background-color: var(--pn-action-hover); }
 .sort-arrow { float: right; opacity: 0.5; font-size: 0.7rem; }
 .card-table thead th.sorted .sort-arrow { opacity: 1; }
-.card-table tbody tr { border-bottom: 1px solid rgba(255, 117, 115, 0.2); transition: all 0.2s ease; }
-.card-table tbody tr:hover { background-color: rgba(255, 117, 115, 0.1); }
-.card-table tbody td { padding: 0.5rem; color: #E6EBC5; vertical-align: middle; }
+.card-table tbody tr { border-bottom: 1px solid var(--pn-line); transition: all 0.2s ease; }
+.card-table tbody tr:hover { background-color: var(--pn-row); }
+.card-table tbody td { padding: 0.5rem; color: var(--pn-text); vertical-align: middle; }
 .gear-preview { width: 80px; text-align: center; padding: 0.3rem !important; }
 .gear-preview img { width: 64px; height: 64px; object-fit: contain; display: block; margin: 0 auto; image-rendering: pixelated; }
 .gear-icon { width: 60px; text-align: center; padding: 0.3rem !important; }

@@ -6,7 +6,7 @@ url: "https://piconav.com"
 # Theme
 remote_theme: just-the-docs/just-the-docs
 
-# Color scheme (can be: light, dark, or custom)
+# Color scheme. Light and dark both live in assets/css/piconav.css
 color_scheme: piconav
 
 # Logo
@@ -60,7 +60,7 @@ exclude:
 
 # Google Fonts
 google_fonts:
-  - "Comfortaa:300,400,500,600,700"
+  - "Comfortaa:400,500,600,700"
 
 # Font settings
 font_family:

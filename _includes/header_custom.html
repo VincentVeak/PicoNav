@@ -1,0 +1,35 @@
+<button type="button" class="pn-toggle" id="pn-toggle" aria-label="Dark mode" aria-pressed="false"><span class="pn-pico"></span><span class="pn-label">Light</span></button>
+<script>
+  /* Theme toggle. A second button sits beside the menu button on phones. */
+  (function () {
+    var root = document.documentElement;
+    var first = document.getElementById('pn-toggle');
+    var menu = document.getElementById('menu-button');
+    var buttons = [first];
+    if (menu) {
+      var small = first.cloneNode(true);
+      small.id = 'pn-toggle-small';
+      menu.parentNode.insertBefore(small, menu);
+      buttons.push(small);
+    }
+    function draw() {
+      var dark = root.getAttribute('data-theme') === 'dark';
+      buttons.forEach(function (b) {
+        b.setAttribute('aria-pressed', dark);
+        b.querySelector('.pn-label').textContent = dark ? 'Dark' : 'Light';
+      });
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var t = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', t);
+        try { localStorage.setItem('pn-theme', t); } catch (e) {}
+        draw();
+        b.classList.remove('pn-flip');
+        void b.offsetWidth;
+        b.classList.add('pn-flip');
+      });
+    });
+    draw();
+  })();
+</script>

@@ -41,29 +41,29 @@ Deep Dungeon merits, afflictions, and gems. Pick a version to see descriptions a
 
 <style>
 .filter-controls { margin: 2rem 0; }
-.card-search { width: 100%; padding: 0.75rem 1rem; font-size: 1rem; border: 2px solid #FF7573; border-radius: 25px; background-color: #1f2a2b; color: #E6EBC5; margin-bottom: 1rem; font-family: 'Comfortaa', sans-serif; }
-.card-search::placeholder { color: rgba(230, 235, 197, 0.5); }
+.card-search { width: 100%; padding: 0.75rem 1rem; font-size: 1rem; border: 1px solid var(--pn-line); border-radius: 25px; background-color: var(--pn-card); color: var(--pn-text); margin-bottom: 1rem; font-family: 'Comfortaa', sans-serif; }
+.card-search::placeholder { color: var(--pn-muted); }
 .version-control { margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
-.version-select { padding: 0.4rem 0.75rem; border: 2px solid #FF7573; border-radius: 25px; background-color: #1f2a2b; color: #E6EBC5; font-family: 'Comfortaa', sans-serif; font-weight: 600; cursor: pointer; }
-.card-table { width: 100%; max-width: 100%; border-collapse: separate; border-spacing: 0; border: 1px solid rgba(255, 117, 115, 0.3); border-radius: 12px; margin: 1rem 0 2.5rem; font-size: 0.8rem; table-layout: fixed; }
-.card-table thead th { background-color: #FF7573; color: #00313A; padding: 0.6rem 0.5rem; text-align: left; font-weight: 600; position: sticky; top: 0; z-index: 10; }
+.version-select { padding: 0.4rem 0.75rem; border: 1px solid var(--pn-line); border-radius: 25px; background-color: var(--pn-card); color: var(--pn-text); font-family: 'Comfortaa', sans-serif; font-weight: 600; cursor: pointer; }
+.card-table { width: 100%; max-width: 100%; border-collapse: separate; border-spacing: 0; border: 1px solid var(--pn-line); border-radius: 12px; margin: 1rem 0 2.5rem; font-size: 0.8rem; table-layout: fixed; }
+.card-table thead th { background-color: var(--pn-action); color: var(--pn-teal); padding: 0.6rem 0.5rem; text-align: left; font-weight: 600; position: sticky; top: 0; z-index: 10; }
 .card-table thead th:first-child { border-top-left-radius: 11px; }
 .card-table thead th:last-child { border-top-right-radius: 11px; }
 .card-table tbody tr:last-child td:first-child { border-bottom-left-radius: 11px; }
 .card-table tbody tr:last-child td:last-child { border-bottom-right-radius: 11px; }
-.card-table tbody td { padding: 0.5rem; color: #E6EBC5; vertical-align: middle; word-wrap: break-word; border-bottom: 1px solid rgba(255, 117, 115, 0.2); }
+.card-table tbody td { padding: 0.5rem; color: var(--pn-text); vertical-align: middle; word-wrap: break-word; border-bottom: 1px solid var(--pn-line); }
 .card-table tbody tr:last-child td { border-bottom: none; }
-.card-table tbody tr:hover { background-color: rgba(255, 117, 115, 0.1); }
+.card-table tbody tr:hover { background-color: var(--pn-row); }
 .gem-icon { text-align: center; padding: 0.3rem !important; }
 .gem-icon img { width: 40px; height: 40px; object-fit: contain; display: block; margin: 0 auto; image-rendering: pixelated; }
 .rarity { font-weight: 600; white-space: nowrap; }
 .card-table td.rarity-common { color: inherit; }
-.card-table td.rarity-uncommon { color: #5AA9F0; }
-.card-table td.rarity-rare { color: #B98BFF; }
-.card-table td.rarity-epic { color: #B98BFF; }
-.card-table td.rarity-legendary { color: #F5B84A; }
+.card-table td.rarity-uncommon { color: var(--pn-uncommon); }
+.card-table td.rarity-rare { color: var(--pn-rare); }
+.card-table td.rarity-epic { color: var(--pn-rare); }
+.card-table td.rarity-legendary { color: var(--pn-legendary); }
 .card-table th.sortable { cursor: pointer; user-select: none; }
-.card-table th.sortable:hover { background-color: #ff8f8d; }
+.card-table th.sortable:hover { background-color: var(--pn-action-hover); }
 .sort-arrow { font-size: 0.7em; margin-left: 0.25rem; }
 </style>
 

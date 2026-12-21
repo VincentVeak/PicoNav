@@ -1,65 +1,63 @@
 ---
 layout: page
+title: User Manual
+nav_order: 2
 icon: fas fa-book
 order: 2
 ---
 
 # PicoNav User Manual
 
-Complete guide to using your PicoNav device.
-
----
+Complete guide to using your PicoNav device. Up to date with firmware v2.1.
 
 ## Table of Contents
 
 1. [Getting Started](#getting-started)
-2. [Hardware Overview](#hardware-overview)
-3. [Charging your PicoNav](#charging-your-piconav)
-4. [Understanding Your Pico](#understanding-your-pico)
-5. [Notification LED](#notification-led)
-6. [Status Screen](#status-screen)
+2. [Status Screen](#status-screen)
+3. [Notification LED](#notification-led)
+4. [Petting your Pico](#petting-your-pico)
+5. [Natures and Thoughts](#natures-and-thoughts)
+6. [Random Events](#random-events)
 7. [Inventory](#inventory)
 8. [Deck](#deck)
 9. [Venture](#venture)
-10. [Activities](#activities)
-11. [Petting your Pico](#petting-your-pico)
-12. [Shop](#shop)
-13. [Wardrobe](#wardrobe)
-14. [Sleep](#sleep)
-15. [Options](#options)
-16. [Basics of Battle](#basics-of-battle)
-17. [Using the PicoNav Update Tool (PNUT)](#using-the-piconav-update-tool-pnut)
+10. [Battle](#battle)
+11. [Deep Dungeon](#deep-dungeon)
+12. [Activities](#activities)
+13. [Shop](#shop)
+14. [Wardrobe](#wardrobe)
+15. [Sleep](#sleep)
+16. [Options](#options)
+17. [PicoNav Update Tool (PNUT)](#piconav-update-tool-pnut)
 
 ---
 
 ## Getting Started
 
-Welcome, Navigator. Thank you for guiding your Pico in a brand new journey together! This information will serve as a complete guide to using the PicoNav.
+Welcome, Navigator. Thank you for guiding your Pico in a brand new journey together!
 
-## Hardware Overview
+To turn your PicoNav on, hold the A button for 2 seconds.
 
-The PicoNav is a tiny device with only two buttons that will be referred to as the A and B button.
+### Buttons
 
-<img src="/assets/images/manual/Buttons.png" style="width: 25%;">
+The PicoNav has only two buttons, A and B. They work the same way in almost every menu:
 
-These buttons can be pressed and held to perform various actions throughout the device, but generally speaking:
+<img src="/assets/images/manual/Buttons.png" alt="A drawing of the PicoNav. The A button is on top and the B button is below it" style="width: 33%;">
 
-- **Pressing the A button** will cycle through menus
-- **Pressing the B button** will confirm menus
-- **Holding the A button** will typically return or cancel
-- **Holding the B button** will provide more information
+| Button | What it does |
+|--------|--------------|
+| **Press A** | Move to the next option |
+| **Press B** | Select |
+| **Hold A** | Go back |
+| **Hold B** | Show more information |
 
-Left-handed? Turn on **LEFT HAND** in the [Options](#options) menu to flip the screen upside down and swap the A and B buttons.
+_Left-handed? Turn on **LEFT HAND** in the [Options](#options) menu to flip the screen upside down and swap the A and B buttons._
 
-## Charging your PicoNav
+### The Main Menu
 
-Standard USB and 5V charging is recommended for the PicoNav. While there is a basic charging IC built into the device to prevent overcharging, avoid fast charging and USB C Power Delivery devices wherever possible.
+This is where you can find your Pico idling or adventuring. Every other menu returns here.
 
-## Understanding Your Pico
-
-After completing the navigation tutorial and introduction, you will be greeted with your Pico in what we call the Main Menu. This menu is where you can find your Pico idling or adventuring, and it is the menu that all activities will return to. Below is a reference of some of the icons in the Main Menu.
-
-<img src="/assets/images/manual/MainMenuNotes.png" style="width: 33%;">
+<img src="/assets/images/manual/MainMenuNotes.png" alt="The Main Menu with numbered icons" style="width: 33%;">
 
 1. Your Pico's current HP
 2. Crops available to harvest in the Farm
@@ -68,244 +66,163 @@ After completing the navigation tutorial and introduction, you will be greeted w
 5. Your Pico's current mood/emotion
 6. Navigation text through the Main Menu
 
-## Notification LED
+From here:
 
-The PicoNav features a notification LED on the top right of the system that displays different colors to alert you to various states and events. Below is a reference of what each color indicates:
+- **Press A** to cycle through the menus
+- **Press B** to open the [Status Screen](#status-screen)
+- **Hold B** to [pet your Pico](#petting-your-pico)
+- **Hold A and B** to turn Do Not Disturb on or off, which silences the LED
 
-| LED Color | Meaning |
-|-----------|---------|
-| <span style="color: orange;">**Orange**</span> | Your Pico is hungry (FOOD is low) |
-| <span style="color: purple;">**Purple**</span> | Your Pico is tired (STAM is low) |
-| <span style="color: hotpink;">**Pink**</span> | Your Pico is both hungry and tired |
-| <span style="color: turquoise;">**Turquoise**</span> | Planted crops are ready for harvest |
-| <span style="color: white;">**White**</span> | Random event is active |
-| <span style="color: red;">**Red**</span> | Injured Pico is ready to revive |
-| <span style="background: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">**Rainbow**</span> | Venture encounter is ready |
-| <span style="color: red;">**Red (Blinking)**</span> | Low battery |
-| <span style="color: green;">**Green (One Pulse)**</span> | Battery is charging |
+### Charging
 
-**Note:** LED brightness can be adjusted or turned off entirely in the [Options](#options) menu. <b>Do Not Disturb</b> mode can be quickly toggled by pressing and holding both the A and B buttons in the main menu.
+Standard USB and 5V charging is recommended for the PicoNav. While there is a basic charging IC built into the device to prevent overcharging, avoid fast charging and USB C Power Delivery devices wherever possible.
 
 ## Status Screen
 
-Pressing the B button in the Main Menu will take you to the Status Screen that shows Your Pico's current status as well as their name. These status meters are directly tied to your Pico's combat stats in battle and are vital to maintain.
+Press B in the Main Menu to see your Pico's name and status meters. These meters are directly tied to your Pico's stats in battle.
 
-<img src="/assets/images/manual/Status1.png" style="width: 33%;">
+<img src="/assets/images/manual/Status1.png" alt="Status Screen with the MOOD, FOOD and STAM meters" style="width: 33%;">
 
-Each status meter goes from 0 - 100% has an indicator below that will give your Pico a stat multiplier based on the value of that status:
+| Meter | Stat | Decreases | Increases |
+|-------|------|-----------|---------|
+| **MOOD** | Attack | Venturing, or losing a battle | Sleeping, petting, Hide & Seek, Tasty Cake |
+| **FOOD** | Defense | Slowly over time | Sweet Fruit, Tasty Cake |
+| **STAM** | Speed | Slowly while awake, or starting a venture | Sleeping, Energy Drink |
 
-| Meter Percentage | Multiplier |
-|-----------------|------------|
-| 100% - 91%      | 1.25x      |
-| 90% - 71%       | 1.10x      |
-| 70% - 51%       | 1.00x      |
-| 50% - 31%       | 0.90x      |
-| 30% - 0%        | 0.75x      |
+The fuller the meter, the stronger the stat:
 
-**MOOD** - Your Pico's happiness affects its **Attack** stat. Mood recovers on its own only while your Pico is asleep (and not on a venture). While awake it holds steady, so [petting your Pico](#petting-your-pico), playing [Hide & Seek](#hide--seek), and treats like Tasty Cake are the ways to cheer it up during the day. This status decreases when venturing into a dungeon or by losing a battle.
+| Meter | Multiplier |
+|-------|------------|
+| 91% - 100% | 1.25x |
+| 71% - 90% | 1.10x |
+| 51% - 70% | 1.00x |
+| 31% - 50% | 0.90x |
+| 0% - 30% | 0.75x |
 
-**FOOD** - Your Pico's hunger affects its **Defense** stat. This status naturally decreases over time and is increased by feeding it. Sweet Fruit is the primary way of feeding your Pico and can be farmed or purchased from the shop. When the FOOD meter is completely depleted, your Pico will begin to lose health over time until they hit 1HP.
+HP slowly recovers on its own as long as FOOD is above 25%. If FOOD runs out completely, your Pico loses health over time until it hits 1 HP. If STAM runs out, MOOD starts to drop instead.
 
-**STAM** - Your Pico's stamina affects its **Speed** stat. This status slowly decreases over time throughout the day, and is also spent to venture into a dungeon. This status is increased by sleeping or by consuming an Energy Drink.
+Press A to see your Pico's stat points, your progress, and your credits:
 
-Pressing the B button once more will show you the individual stat points as well as your current Venture progress and your total amount of credits you currently possess:
+<img src="/assets/images/manual/Status2.png" alt="Stat points, floor and credits" style="width: 33%;">
 
-<img src="/assets/images/manual/Status2.png" style="width: 33%;">
+Progress is shown with an **F** for normal Venture floors and a **D** in the Deep Dungeon. During a Deep Dungeon run, press A again to see your gem, merits, and afflictions. Press B to browse the list and hold B to read what each one does.
 
-**Note:** While playing the normal Venture mode, progress is denoted by the number of floors cleared with an "F", while in the Deep Dungeon mode progress is denoted with a "D".
+## Notification LED
 
-## Inventory
+The LED on the top right of the system lets you know when your Pico needs you:
 
-Pressing the A button while in the main menu will take you to a suite of menus. First and foremost is the Inventory menu. This is where consumables such as Sweet Fruit and Health Potions are kept. Each collected consumable can have up to 9 of a single item in your inventory.
+| LED Color | Meaning |
+|-----------|---------|
+| <span class="pn-led" style="--c: #FF9A2E">**Orange**</span> | Your Pico is hungry (FOOD is 25% or lower) |
+| <span class="pn-led" style="--c: #A970FF">**Purple**</span> | Your Pico is tired (STAM is 25% or lower) |
+| <span class="pn-led" style="--c: #FF6FB5">**Pink**</span> | Your Pico is both hungry and tired |
+| <span class="pn-led" style="--c: #30D5C8">**Turquoise**</span> | Planted crops are ready for harvest |
+| <span class="pn-led" style="--c: #FFFFFF">**White**</span> | Random event is active |
+| <span class="pn-led" style="--c: #FF4545">**Red**</span> | Your injured Pico is ready to revive |
+| <span class="pn-led rainbow">**Rainbow**</span> | Your venture battle is ready |
+| <span class="pn-led" style="--c: #FF4545">**Red (Blinking)**</span> | Low battery |
+| <span class="pn-led" style="--c: #4CD964">**Green (One Pulse)**</span> | Battery is charging |
 
-- **Pressing A** on this screen will cycle between the items and navigation
-- **Pressing B** on an item will consume the item. Pressing B on the page number will cycle to the next page
-- **Holding A** will return you to the Main Menu
-- **Holding B** on an item will give more information about the item
-
-## Deck
-
-The Deck Menu is where players can build and equip up to 3 different decks used for battle. The Deck Menu is split into three main sections:
-
-- Deck Selection
-- Deck Edit
-- Card/Gem Selection
-
-### Deck Selection
-
-The first portion of the Deck Menu has you select a deck to view and edit.
-
-<img src="/assets/images/manual/Deck Select1.png" style="width: 33%;">
-
-- **Pressing the A button** here will cycle between decks
-- **Pressing B** will select the hovered deck to edit the contents of the deck. This is denoted by an outline around the square deck index
-- **Holding A** will return you to the Main Menu
-- **Holding B** will equip the hovered deck. This is denoted by changing the color of the square deck index.
-
-<img src="/assets/images/manual/Deck Select2.png" style="width: 33%;">
-
-### Deck Edit
-
-The second portion of the Deck Menu allows you to choose the specific deck slot you wish to edit. Each deck contains 10 cards and up to 1 gem. Each deck can have up to two copies of a card, denoted by the pips under the card name.
-
-<img src="/assets/images/manual/Deck Edit1.png" style="width: 33%;">
-
-The current item being viewed and hovered is denoted by the lighter/reversed color on the bottom portion of the screen. Each square signifies a card in the deck and the circle at the end of the deck signifies the gem slot for that deck.
-
-- **Pressing the A button** here will cycle through the cards and gem within the deck
-- **Pressing B** will select the hovered card or gem to choose a new item to replace it with
-- **Holding A** will return you to Deck Selection
-- **Holding B** will give you more information about the specific card or gem you are hovering over
-
-### Card/Gem Selection
-
-The third portion of the Deck Menu allows you to swap the current selected card or gem with a different on in your collection.
-
-<img src="/assets/images/manual/Deck Edit2.png" style="width: 33%;">
-
-- **Pressing A** on this screen will cycle between the items and navigation
-- **Pressing B** on an item will add that card or gem to the deck and replace your old card. Pressing B on the page number will cycle to the next page
-- **Holding A** will return you to the Deck Selection Menu
-- **Holding B** on an item will give more information about the card or gem
-
-In this menu, you can also see how many copies of a card you have in the deck if there are pips under the card icon.
-
-## Venture
-
-The Venture Menu is where your Pico can begin a venture into a dungeon.
-
-### Venture Menu
-
-<img src="/assets/images/manual/Venture1.png" style="width: 33%;">
-
-In order to begin your quest for loot and progression, a venture must be started. In this menu players can see their next opponent as well as the first two available cards in the opponent's deck. Pressing and holding the B button will give more information about the first card.
-
-Each venture consumes 5 stamina points and places your Pico in the "Venturing" state where a timer ticks down in the main menu while your Pico travels to the dungeon. The default time for a venture is 30 minutes. When the timer runs out, the main menu shows **BATTLE** and the notification LED glows rainbow; press B to begin the battle. Once the battle is over, you can start your next venture right away.
-
-While in the Venturing state, Picos may not sleep. You may return to the Venture Menu to cancel your current venture if necessary, though stamina points will not be refunded.
-
-### Deep Dungeons
-
-Once players clear all 30 main floor dungeons, a new option unlocks in the Venture Menu to begin Deep Dungeon runs. The goal of the Deep Dungeon is to get as far down as possible before getting KO'd. While in this mode:
-
-- Player's card collections are reset to their starter cards
-- Opponents will be fully randomized (gear and decks) and possess the chance to have a random gem equipped
-- Cards will have a 20% chance to drop as a random reward to use for your current run
-- Head and body gear have double the drop chance (20%) compared to the main Venture mode
-- Med Kits are disabled while in the Deep Dungeon
-- Player Inventory, Gems (but not cards), and Wardrobe are still fully accessible between modes
-
-Once a player is KO'd, they will be removed from the Deep Dungeon and return to the main Venture mode will all of their original cards in their collection.
-
-## Activities
-
-The Activities menu is where minigames and other things to do with your Pico live. A **\*** next to ACTIVITIES means something in it is ready to reward you.
-
-- **FARM** - Plant one of three different crops to harvest at a later time. Each crop takes 8 hours of real world time to fully bloom for harvesting. When a crop is ready for harvesting, an icon will appear in the main menu and the notification LED will pulse turquoise. Once harvested, you will be granted a random quantity of 1-3 stacks of the harvested item.
-- **HIDE & SEEK** - Your Pico hides in one of eight grass patches and you get two tries to find it (see below).
-- **SLOTS** and **BLACKJACK** - Try your luck with your credits.
-- **BACKGROUNDS** - Choose the scene behind your Pico. Unlocks with the Deep Dungeon.
-- **TRAINING** - A practice battle against a training dummy (see below).
-
-### Hide & Seek
-
-Your Pico hides in one of eight grass patches, and you have two tries to find it. If you pick the wrong patch, a hint shows whether your Pico is right next to it. Finding your Pico gives:
-
-- **MOOD +20**
-- **SELF SPD +1** at the start of your next battle
-
-This reward can be earned once every 2 hours. When it's ready, a **\*** appears next to ACTIVITIES and HIDE & SEEK. You can still play while it's recharging, just without the reward. Every so often your Pico finds an item while hiding, too!
-
-### Training
-
-Training is a practice battle against a training dummy, perfect for trying out cards and decks. It's always available.
-
-- You battle with your equipped deck and current stats.
-- The dummy never attacks, and both Picos are healed to full every turn, so nobody can lose.
-- Nothing is gained or lost: no credits, drops, stamina, mood, or injuries, and your next-battle bonuses from petting and Hide & Seek are saved for a real battle.
-- To leave, hold both the A and B buttons and choose **LEAVE?**
+LED brightness and how long it stays on can be changed in the [Options](#options) menu.
 
 ## Petting your Pico
 
-Hold the B button on the main menu to pet your Pico. It walks over (press B to skip the walk), and then each press of B gives it a pat. Fill the meter with 10 pats and your Pico will cheer. Press A or B to skip the cheer, or hold A to stop petting at any time.
+<img src="/assets/images/manual/Petting1.png" alt="Petting your Pico with the bar filling up" style="width: 33%;">
+
+Hold B on the Main Menu to pet your Pico. It walks over (press B to skip the walk), and then each press of B gives it a pat. 10 pats fill the meter. Hold A to stop at any time.
 
 Once every 2 hours, petting also rewards you with:
 
 - **MOOD +20**
 - **SELF ATK +1** at the start of your next battle
 
-When this reward is ready, your Pico flashes a heart now and then on the main menu. You can pet your Pico whenever you like; it just won't give the reward again until the 2 hours are up.
+Your Pico flashes a heart every so often when the reward is ready. You can still pet your Pico whenever you like, just without the reward.
 
-## Shop
+## Natures and Thoughts
 
-As you progress through dungeons and win battles, you will earn credits to spend in the shop. In the shop you will find standard items such as Med Kits and Health Potions, but there is also a chance to find rare items such as Card Boosters and Random Gems. These rare items are denoted by a circle icon and are re-rolled after a battle.
+### Natures
 
-<img src="/assets/images/manual/Shop1.png" style="width: 33%;">
+How you raise your Pico slowly shapes who it becomes. Every Pico starts out **NEUTRAL** and takes about 3 days to earn a nature. It can change again later if you start treating it differently. You'll see a message when it happens. Paused time doesn't count.
 
-## Wardrobe
+| Nature | What brings it out | What changes |
+|--------|--------------------|--------------|
+| **CHEERFUL** | Keeping every meter at 50% or higher | FOOD and STAM drop slower |
+| **PLAYFUL** | Hide & Seek, Slots, and Blackjack | Runs around more |
+| **GLUTTON** | Eating lots of Sweet Fruit, especially when nearly full | Sweet Fruit fills more, but FOOD drops faster |
+| **LAZY** | Resting with plenty of STAM and skipping ventures | Recovers STAM faster asleep, but loses more MOOD on ventures and doesn't like waking up |
+| **BRAVE** | Winning when things look bad, beating bosses, and setting Deep Dungeon records | Recovers from injuries faster |
+| **GREEDY** | Gambling and saving up 2000 credits or more | Finds a few credits now and then, but loses a little MOOD on purchases of 100 or more |
+| **TIMID** | Losing battles, injuries, and bad events | Fewer bad events, but ventures take a little longer |
+| **GRUMPY** | Letting FOOD or MOOD drop below 30% | Meters drop slower when they're low, but Tasty Cake only gives half the MOOD |
 
-The wardrobe is where you can change your Pico's outfits with gear you have acquired. Players can save three different outfits and they are not tied to a specific deck our loadout. Each gear set consists of a head and body gear piece and have no direct effect on your Picos stats, making them purely cosmetic. Similar to the Inventory and Deck menus, the Wardrobe is split between an Outfit Selection section and a Gear Selection Section.
+### Thoughts and Dreams
 
-<img src="/assets/images/manual/Wardrobe1.png" style="width: 33%;">
+Every so often a thought bubble appears over your Pico, even while it sleeps. Press B to see what's on its mind. It's just for fun and has no effect on the game.
 
-### During Outfit Selection:
+## Random Events
 
-- **Pressing the A button** here will cycle between outfits
-- **Pressing B** will select the hovered outfit to edit your outfit. This is denoted by an outline around the square outfit index
-- **Holding A** will return you to the Main Menu
-- **Holding B** will equip the hovered outfit. This is denoted by changing the color of the square outfit index.
+Sometimes your Pico runs into something on its own. The LED pulses white and the Main Menu shows **???**. Press B to see what happened.
 
-For a full list of gear items, [click here](#).
+Events can be good or bad. You might find credits or a free item, have your crops ripen early, or get robbed. Some only appear in the Deep Dungeon, where they can offer you a choice or start a battle.
 
-## Sleep
+## Inventory
 
-Over the course of time your Pico will grow tired. Putting them to sleep is the primary way to recoup your stamina. While asleep, your inventory will be inaccessible and you cannot go on Ventures and the rate of hunger will slow down while asleep. You may wake your Pico up at any time by cycling to the "WAKE" option.
+This is where your items are kept. You can carry up to 9 of each item, but only 1 Med Kit. Press B on an item to use it, or on the page number to see the next page.
 
-## Options
+| Item | What it does |
+|------|--------------|
+| **Sweet Fruit** | FOOD +40 |
+| **Energy Drink** | STAM +40 |
+| **Health Potion** | Heals 50% of max HP |
+| **Tasty Cake** | MOOD +40 and FOOD +10 |
+| **Scry Glass** | Doubles the drop chance of your next battle |
+| **Floor Map** | Skips the wait for a venture |
+| **Med Kit** | Revives an injured Pico with full HP. In Deep Dungeon, this also prevents getting kicked from your current run |
 
-The Options menu contains various useful settings and options to make using the PicoNav more convenient.
+## Deck
 
-### Pause
+Decks are fundamental components of battles within dungeons. Build up to 3 decks and choose which one to take into battle. Each deck has 10 cards, with up to 2 copies of the same card.
 
-At any point in time you may pause the game by choosing this setting. While paused, time and progress are completely halted and may be resumed by going back to this setting to Resume operation. This is useful while travelling for extended periods of time and you wish to maintain your Pico's current health and statuses.
+### Choosing a deck
 
-### Backlight
+<img src="/assets/images/manual/Deck Select1.png" alt="Choosing between three decks" style="width: 33%;">
 
-You can adjust the screen backlight to different brightness settings (Low, Medium, High. Default is Medium)
+- **Press B** to edit the deck. It's outlined while you edit
+- **Hold B** to equip the deck. The equipped deck changes color
 
-### LED
+<img src="/assets/images/manual/Deck Select2.png" alt="The outlined deck is being edited" style="width: 33%;">
 
-You can adjust the notification LED to different brightness settings or turn the LED off entirely (Low, Medium, High, Off. Default is Medium)
+### Editing a deck
 
-### Backup
+<img src="/assets/images/manual/Deck Edit1.png" alt="Editing a deck, one card at a time" style="width: 33%;">
 
-This option is used in conjunction with the PicoNav Update Tool (PNUT) to back up your current save into a file on your PC. For more information, please refer to the PNUT usage section.
+Each square at the bottom of the screen is a card in your deck, and the lighter one is the card you're looking at. The pips under the card show how many copies are in the deck.
 
-### Restore
+- **Press A** to move through your cards
+- **Press B** to swap the card for another one in your collection
+- **Hold B** to read what the card does
 
-This option is used in conjunction with the PicoNav Update Tool (PNUT) to restore your save file from your PC back to our PicoNav with a compatible software version. For more information, please refer to the PNUT usage section.
+<img src="/assets/images/manual/Deck Edit2.png" alt="Picking a replacement card from your collection" style="width: 33%;">
 
-### Left Hand
+You can find every card in the [Card Reference Database]({% link docs/CardList.md %}).
 
-Turn this on to play with the PicoNav in your left hand. The screen turns upside down and the A and B buttons swap, everywhere in the game. To power on, hold the button that is A in your current mode.
+## Venture
 
-### Power Off
+Ventures are how you battle, earn credits, and find new cards and gear. The Venture Menu shows your next opponent and the first two cards in its deck. Hold B to read the first card.
 
-This setting powers the PicoNav off. To turn it back on, hold the A button for 2 seconds.
+<img src="/assets/images/manual/Venture1.png" alt="The Venture Menu with the next opponent" style="width: 33%;">
 
-### Reset All
+1. Press B to set off. This costs 5 STAM.
+2. Your Pico travels for 30 minutes.
+3. When the timer runs out, the Main Menu shows **BATTLE** and the LED glows rainbow. Press B to begin.
 
-Resets all settings back to factory (**WARNING: SAVE DATA WILL BE DELETED**).
+Your Pico can't sleep while venturing. To cancel, open the Venture Menu again and press B. The STAM isn't refunded.
 
-### About
+There are 30 main floors. Clearing all of them unlocks the [Deep Dungeon](#deep-dungeon) and Backgrounds. After that, you can keep venturing against random opponents for double credits.
 
-Displays the current software version of the PicoNav being ran on the device.
+## Battle
 
-## Basics of Battle
-
-Battles are a core function in the PicoNav and understanding what is happening on a one inch screen can be daunting at first. In this section we will cover the flow of battle and the break down the visual elements on the screen during gameplay.
-
-<img src="/assets/images/manual/Battle1.png" style="width: 33%;">
+<img src="/assets/images/manual/Battle1.png" alt="The battle screen with numbered parts" style="width: 33%;">
 
 1. Player Counter (if available)
 2. Arena Counter (if available)
@@ -313,31 +230,206 @@ Battles are a core function in the PicoNav and understanding what is happening o
 4. Player Hand (Card Selection)
 5. Card/Counter Name
 
-At the start of the battle players will choose the card they wish to use. During a battle, many cards will have the ability to place, remove, and replace counters on the field as well as do damage or buff/debuff players. Tracking this information with two buttons can be done as follows:
+Many cards place, remove, or replace counters on the field as well as deal damage or change stats.
 
-- **Pressing the A button** cycles through your current context (card list or counters)
-- **Pressing the B button** selects the hovered card to use in battle for the upcoming turn
-- **Holding the A button** changes context from Card view to Counter view.
-- **Holding the B button** gives more information about the particular card or counter selected and their effects
-- **Holding both the A and B buttons** gives you the option to concede the battle. Conceding is still considered a loss and your Pico's mood will decrease as well as lose some credits, but you will not have to worry about the injury timer or losing more HP.
+- **Press A** to cycle through your cards or the counters
+- **Press B** to play the card
+- **Hold A** to switch between cards and counters
+- **Hold B** to read what the card or counter does
+- **Hold A and B** to concede
 
-Bonuses you earned before the battle, such as **SELF ATK +1** from petting or **SELF SPD +1** from Hide & Seek, are shown and applied at the very start of your next battle (including Deep Dungeon battles). They stack with each other and are used up by that battle.
+Each turn plays out in this order:
 
-Once the card has been selected, the faster Pico attacks first. Some cards have priority assigned to them, which increases the speed calculation for the turn and will often times go first. The turn order goes as follows:
-
-1. The faster Pico (P1) attacks first
+1. The faster Pico (P1) attacks first. Cards with priority usually go first
 2. The slower Pico (P2) attacks second
-3. If applicable, the counter of P1 activates
-4. If applicable, the counter of P2 activates
-5. If applicable, the Arena counter activates.
-6. The next turn begins
+3. P1's counter activates
+4. P2's counter activates
+5. The Arena counter activates
 
-There are several different cards with unique effects that can be difficult to convey full descriptions over 39 characters of text, so you can find the [full card list here]({% link docs/CardList.md %}).
+Bonuses you earned beforehand, like **SELF ATK +1** from petting, are used up at the start of the battle. They all stack with each other.
 
-Battles are won by KOing the other player and winning a battle grants a random amount of credits (1-3 credits) as well as a chance for cards and/or gear based on the game mode. Health does not recover to full after a battle, so staying healthy is key!
+### Winning
 
-Losing a battle will see Pico's mood drop by 50 points and half of their credits will be lost! Your Pico will also be injured and unable to venture into another dungeon for one hour unless a Med Kit is used.
+You earn 1-10 credits, with a 10% chance to also find a piece of gear. Each of the 30 main floors also rewards you with a card. HP doesn't recover after a battle, so staying healthy is key!
 
-## Using the PicoNav Update Tool (PNUT)
+### Losing
 
-*To be documented*
+You lose 50 MOOD and 10% of your credits, and your Pico is injured for one hour. When the hour is up, press B on the Main Menu to revive it with 1 HP. A Med Kit skips the wait and restores full HP.
+
+Conceding costs the same MOOD and credits, but your Pico isn't injured.
+
+## Deep Dungeon
+
+The Deep Dungeon unlocks after floor 30. Every run starts fresh with a small deck, and the goal is to get as deep as you can before you're knocked out. Find it by pressing A in the Venture Menu.
+
+### Starting a run
+
+<img src="/assets/images/manual/DeepDungeon1.png" alt="Drafting 1 of 3 cards for a Deep Dungeon run" style="width: 33%;">
+
+A run costs **50 credits**.
+
+1. **Pick a gem.** You're offered 3, and the one you choose changes how your whole run plays.
+2. **Pick 1 of the 3 randomly drafted Merits. Merits are perks that will help you along your DD run**
+3. **Draft your cards.** Choose 1 of 3 cards, three times. The cards Pierce and Block are always included in new DD runs
+
+Your regular cards and decks are safe and come back when the run ends. Your items and outfits stay with you the whole time.
+
+### During a run
+
+- Floors don't cost any STAM, but the 30 minute timer still applies.
+- Each win has a 20% chance to drop a card and a 20% chance to drop gear. Cards you find join your run and unlock in your main collection too.
+- Every 10th floor is a **boss** with higher stats. Regular opponents get stronger after each one.
+
+### Merits and Afflictions
+
+Beat a boss and you'll get two things:
+
+- **Merits** help you for the rest of the run. Choose 1 of 3 after every boss.
+- **Afflictions** make the run harder by buffing enemies or debuffing your Pico, and one is added after every boss.
+
+You can have up to 6 of each. After that, a new merit has to replace an old one, and your afflictions level up instead, up to level 3.
+
+See the [full list of merits, afflictions, and gems]({% link docs/MeritsAfflictionsGems.md %}).
+
+### How a run ends
+
+- **Getting knocked out** ends the run, along with the usual penalties for losing. If you're carrying a Med Kit, it's used automatically and you retry the same floor with full HP. The Revive gem does the same once, with half HP.
+- **Forfeiting** from the Venture Menu ends the run early.
+- **Clearing floor 60** earns 150 credits and a new background, if you have any left to unlock. You can end the run there or keep going just for fun.
+
+## Activities
+
+Minigames and other things to do with your Pico. A **\*** next to ACTIVITIES means a reward is waiting.
+
+### Farm
+
+<img src="/assets/images/manual/Farm1.png" alt="Three pots with a ripe, a growing and a newly planted crop" style="width: 33%;">
+
+Plant a crop in each of your three pots: Sweet Fruit, Energy Drink, or Health Potion. Crops take 6 hours to grow and give 1-3 of the item randomly. You'll see an icon on the Main Menu when something is ready.
+
+### Hide & Seek
+
+<img src="/assets/images/manual/HideSeek1.png" alt="Finding your Pico in the grass" style="width: 33%;">
+
+Your Pico hides in one of eight grass patches, and you have two tries to find it. If you pick a patch right next to your Pico, you'll see a **!** as a hint. Finding it gives you:
+
+- **MOOD +20**
+- **SELF SPD +1** at the start of your next battle
+
+After you find your Pico, you can play again in 2 hours. If you don't, you can try again right away. Every so often there's an item hiding, too!
+
+### Slots
+
+<img src="/assets/images/manual/Slots1.png" alt="A winning diagonal of hearts on the slot machine" style="width: 33%;">
+
+Each spin costs 1 credit. Press B to stop each reel. Rows and diagonals pay 2, 3, 5, 10, or 50 credits depending on the symbol, and a jackpot also gives you a random item.
+
+### Blackjack
+
+<img src="/assets/images/manual/Blackjack1.png" alt="A hand of blackjack against the dealer" style="width: 33%;">
+
+Bet 1, 5, or 10 credits. A win pays 2x your bet, a natural blackjack pays 3x, and a tie gives your bet back. The dealer draws to 17.
+
+### Training
+
+<img src="/assets/images/manual/Training1.png" alt="A training battle against the dummy" style="width: 33%;">
+
+A practice battle for trying out cards and decks. The dummy never attacks, both Picos heal to full every turn, and nothing is gained or lost. Hold A and B to leave.
+
+### Backgrounds
+
+<img src="/assets/images/manual/Backgrounds1.png" alt="Choosing the Forest background" style="width: 33%;">
+
+Choose the scene behind your Pico. This unlocks along with the Deep Dungeon, and you can earn more by clearing floor 60.
+
+## Shop
+
+Spend the credits you've earned here. The first six items are always in stock. The shop also carries 4 uncommon items and 1 rare item, which change every 3 battles and at the start of a Deep Dungeon run. **SHOP\*** means there's something new.
+
+<img src="/assets/images/manual/Shop1.png" alt="The shop showing an item and its price" style="width: 33%;">
+
+| Item | Credits | What it does |
+|------|---------|--------------|
+| **Sweet Fruit** | 10 | Always in stock |
+| **Health Potion** | 15 | Always in stock |
+| **Energy Drink** | 20 | Always in stock |
+| **Floor Map** | 25 | Always in stock |
+| **Tasty Cake** | 30 | Always in stock |
+| **Scry Glass** | 30 | Always in stock |
+| **Charms** | 3-6 | Uncommon. Start your next battle with a counter on you or your opponent |
+| **ATK, DEF and SPD Badges** | 8 | Uncommon. +2 to that stat at the start of your next battle |
+| **Card Pack** | 25 | Uncommon. A random new card |
+| **Lucky Coin** | 3 | Rare. Doubles the credits from your next win |
+| **Med Kit** | 40 | Rare. Revives your Pico |
+| **Draft Pack** | 60 | Rare. Pick 1 of 3 new cards |
+| **Gear Drop** | 100 | Rare. A random new piece of gear |
+| **Purify Pill** | 50 | Rare, Deep Dungeon only. Removes one affliction |
+| **Merit Orb** | 60 | Rare, Deep Dungeon only. Draft one merit |
+
+Only one charm or badge can be active at a time.
+
+## Wardrobe
+
+Dress up your Pico with the gear you've found. You can save three outfits, each with a head and a body piece. Gear is purely cosmetic and doesn't affect your stats.
+
+<img src="/assets/images/manual/Wardrobe1.png" alt="The Wardrobe with an outfit being edited" style="width: 33%;">
+
+- **Press B** to edit the outfit
+- **Hold B** to equip the outfit
+
+See all of the [head gear]({% link docs/HeadGearList.md %}) and [body gear]({% link docs/BodyGearList.md %}).
+
+## Sleep
+
+Sleeping is the main way to recover STAM and MOOD, and your Pico gets hungry slower too. A full night takes about 8 hours, and then your Pico wakes up on its own. You can wake it sooner by choosing **WAKE**.
+
+You can't use items or go on ventures while your Pico is asleep.
+
+## Options
+
+| Option | What it does |
+|--------|--------------|
+| **PAUSE** | Stops all time and progress until you choose RESUME. Useful while travelling |
+| **BACKLIGHT** | Screen brightness: Low, Medium, or High |
+| **SCRN TIME** | How long before the screen turns off: 15, 30, 45, or 60 seconds |
+| **LED** | LED brightness: Low, Medium, High, or Off |
+| **LED TIME** | How long a notification keeps the LED on: 1, 5, 10, or 15 minutes, or Always |
+| **BATTERY %** | Shows an estimated battery percentage on the Main Menu |
+| **LEFT HAND** | Flips the screen and swaps the A and B buttons everywhere. To power on, hold whichever button is A |
+| **BACKUP** | Gets your save ready to copy to your PC with [PNUT](#piconav-update-tool-pnut) |
+| **RESTORE** | Gets your PicoNav ready to load a save from [PNUT](#piconav-update-tool-pnut) |
+| **POWER OFF** | Turns the PicoNav off |
+| **RESET ALL** | Resets everything to factory settings. **THIS DELETES YOUR SAVE DATA** |
+| **ABOUT** | Shows your firmware version |
+
+## PicoNav Update Tool (PNUT)
+
+PNUT is a Windows app that updates your PicoNav, backs up your save, and more. Get it from the [Downloads]({% link docs/downloads.md %}) page and connect your PicoNav with a USB data cable. PNUT shows when it's been detected.
+
+![The main screen of PNUT](/assets/images/updates/2026-10-04/PNUT1.png)
+
+### Back up your save
+
+1. On your PicoNav, go to **OPTIONS > BACKUP** and confirm. The screen shows **USE PNUT**.
+2. In PNUT, click **Backup save** and choose where to keep the file.
+3. Hold A on your PicoNav to leave the screen.
+
+### Restore a save
+
+1. In PNUT, click **...** and choose your save file.
+2. On your PicoNav, go to **OPTIONS > RESTORE** and confirm.
+3. In PNUT, click **Restore save**. It loads the next time your PicoNav starts.
+
+PNUT warns you if the save came from a different firmware version. Restoring it anyway can corrupt your data.
+
+### Update your firmware
+
+1. **Back up your save first.**
+2. In PNUT, open the **Firmware** section and pick a channel. **Stable** is recommended. **Beta** gets new features early, but may have bugs.
+3. Pick a version and click **Flash to device**. Your PicoNav restarts when it's done.
+
+### Other features
+
+- **Save data:** edit your Pico, cards, decks, gear, and Deep Dungeon run.
+- **Colors:** change the four colors your PicoNav uses. They're saved with your save file.
+- **Screenshots:** save a picture of your PicoNav's screen.
