@@ -22,9 +22,9 @@ permalink: /
 
 <div class="pn-grid">
 <div class="pn-card peach"><span class="pn-tile"><img src="/assets/images/brand/item_potion.png" alt=""></span><h3>Downloads</h3><p>Get the latest software packages for the PicoNav and the PNUT</p><a href="/docs/downloads">View Downloads →</a></div>
-<div class="pn-card cream"><span class="pn-tile"><img src="/assets/images/brand/head_tophat.png" alt=""></span><h3>FAQ</h3><p>Frequently asked questions and answers</p><a href="/docs/faq">Browse FAQ → (Coming Soon)</a></div>
-<div class="pn-card pink"><span class="pn-tile"><img src="/assets/images/brand/head_space.png" alt=""></span><h3>Updates &amp; Blog</h3><p>Latest news, patch notes, and announcements</p><a href="/docs/updates">View Updates →</a></div>
-<div class="pn-card teal"><span class="pn-tile"><img src="/assets/images/brand/head_ears.png" alt=""></span><h3>Shop</h3><p>Purchase PicoNav and accessories</p><a href="https://veak.design/collections/piconav">Visit Store →</a></div>
+<div class="pn-card cream"><span class="pn-tile"><img class="p" src="/assets/images/brand/head_tophat.png" alt=""></span><h3>FAQ</h3><p>Frequently asked questions and answers</p><a href="/docs/faq">Browse FAQ → (Coming Soon)</a></div>
+<div class="pn-card pink"><span class="pn-tile"><img class="p" src="/assets/images/brand/head_space.png" alt=""></span><h3>Updates &amp; Blog</h3><p>Latest news, patch notes, and announcements</p><a href="/docs/updates">View Updates →</a></div>
+<div class="pn-card teal"><span class="pn-tile"><img class="p" src="/assets/images/brand/head_ears.png" alt=""></span><h3>Shop</h3><p>Purchase PicoNav and accessories</p><a href="https://veak.design/collections/piconav">Visit Store →</a></div>
 </div>
 
 ## What is the PicoNav?
@@ -36,9 +36,9 @@ PicoNav is an innovative virtual pet device that combines the nostalgia of class
 <div class="pn-feats">
 <div class="pn-feat"><span class="pn-tile"><img src="/assets/images/brand/item_fruit.png" alt=""></span><p><strong>Interactive Virtual Pet</strong> - Feed, care, and battle with your Pico</p></div>
 <div class="pn-feat"><span class="pn-tile"><img class=c src="/assets/images/cards/Card%20Icons_All_00.png" alt=""></span><p><strong>Turn Based Card Battles</strong> - Battle other Picos using your powerful abilities stored in decks</p></div>
-<div class="pn-feat"><span class="pn-tile"><img src="/assets/images/brand/head_wizard.png" alt=""></span><p><strong>Customization</strong> - Personalize your PicoNav experience from the cards you battle with, to the colors your screen displays!</p></div>
+<div class="pn-feat"><span class="pn-tile"><img class="p" src="/assets/images/brand/head_wizard.png" alt=""></span><p><strong>Customization</strong> - Personalize your PicoNav experience from the cards you battle with, to the colors your screen displays!</p></div>
 <div class="pn-feat"><span class="pn-tile"><img class=c src="/assets/images/cards/Card%20Icons_All_11.png" alt=""></span><p><strong>Regular Updates</strong> - New content and features added frequently via the PicoNav Update Tool (PNUT)</p></div>
-<div class="pn-feat"><span class="pn-tile"><img src="/assets/images/brand/head_sprout.png" alt=""></span><p><strong>Open Source</strong> - Community-driven development!</p></div>
+<div class="pn-feat"><span class="pn-tile"><img class="p" src="/assets/images/brand/head_sprout.png" alt=""></span><p><strong>Open Source</strong> - Community-driven development!</p></div>
 </div>
 
 ---

@@ -144,7 +144,9 @@ blockquote { margin: 1rem 0; padding: 14px 18px; border-left: 0; border-radius: 
 
 /* Markdown tables */
 .table-wrapper { border-radius: var(--pn-r-card); box-shadow: none; border: 1px solid var(--pn-line); background: var(--pn-card); }
-.main-content table { background: var(--pn-card); }
+.main-content .table-wrapper table { background: var(--pn-card); border-collapse: separate; border-spacing: 0; margin: 0; }
+.main-content .table-wrapper:not(:has(.card-table)) :is(th, td) { border: 0; }
+.main-content .table-wrapper:not(:has(.card-table)) tbody tr + tr td { border-top: 1px solid var(--pn-line); }
 th, td { background: transparent; border-color: var(--pn-line) !important; color: var(--pn-text); }
 .table-wrapper thead th { background: var(--pn-pink); color: var(--pn-teal); font-weight: 700; }
 
@@ -175,7 +177,11 @@ th, td { background: transparent; border-color: var(--pn-line) !important; color
 /* Manual */
 .main-content img[src*="/images/manual/"], .main-content img[src*="/images/updates/"] { border-radius: var(--pn-r-card); }
 .main-content img[src*="/images/manual/"] { min-width: min(100%, 280px); border-radius: 10px; }
-.main-content img[src*="/manual/Buttons"] { width: min(100%, 460px) !important; }
+.pn-buttons { position: relative; width: 100%; max-width: 660px; aspect-ratio: 590 / 212; margin: 28px auto; container-type: inline-size; }
+.pn-buttons img { position: absolute; left: 0; top: 0; width: 67.8%; height: auto; }
+.pn-buttons span { position: absolute; left: 69.2%; top: 23.1%; translate: 0 -50%; display: flex; align-items: center; gap: 1.8cqi; font-size: 4.1cqi; font-weight: 700; line-height: 1; white-space: nowrap; }
+.pn-buttons span::before { content: ""; width: 6cqi; height: 3px; border-radius: 3px; background: currentColor; }
+.pn-buttons span + span { top: 76.9%; }
 .pn-led { display: inline-flex; align-items: center; gap: 8px; }
 .pn-led::before { content: ""; width: 14px; height: 14px; border-radius: 50%; background: var(--c); border: 1px solid var(--pn-muted); flex: none; }
 .pn-led.rainbow::before { background: conic-gradient(#FF4545 0 16.6%, #FF9A2E 0 33.3%, #FFE14A 0 50%, #4CD964 0 66.6%, #30A8FF 0 83.3%, #A970FF 0); }
@@ -216,14 +222,16 @@ th, td { background: transparent; border-color: var(--pn-line) !important; color
 [data-theme="dark"] .pn-card.teal { background: #1B3A40; }
 .pn-tile { width: 80px; height: 80px; display: grid; place-items: center; position: relative; isolation: isolate; }
 .pn-tile::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: 18px; background: var(--pn-teal); }
-.pn-tile img { width: 64px; height: 64px; image-rendering: pixelated; display: block; }
+.pn-tile img { width: 64px; height: auto; image-rendering: pixelated; display: block; }
 .pn-tile img.c { width: 55px; height: 55px; }
 .pn-card.teal .pn-tile::before { background: #0E1F23; }
 .pn-feats { display: grid; gap: 12px; margin: 16px 0 8px; }
 .pn-feat { display: flex; gap: 18px; align-items: center; background: var(--pn-card); border-radius: var(--pn-r-card); padding: 14px; }
 .main-content .pn-feat p { margin: 0; }
 .pn-feat .pn-tile { flex: none; width: 64px; height: 64px; }
-.pn-feat .pn-tile img { width: 48px; height: 48px; }
+.pn-feat .pn-tile img { width: 48px; height: auto; }
+.pn-tile img.p { width: 72px; }
+.pn-feat .pn-tile img.p { width: 54px; }
 .pn-feat .pn-tile img.c { width: 44px; height: 44px; }
 
 @media (max-width: 42rem) {
@@ -253,9 +261,9 @@ th, td { background: transparent; border-color: var(--pn-line) !important; color
 }
 @keyframes pn-swing {
   0% { rotate: 0deg; }
-  20% { rotate: 1.8deg; }
-  45% { rotate: -1.3deg; }
-  68% { rotate: .7deg; }
+  20% { rotate: 2.4deg; }
+  45% { rotate: -1.7deg; }
+  68% { rotate: .9deg; }
   86% { rotate: -.3deg; }
   100% { rotate: 0deg; }
 }
@@ -287,7 +295,7 @@ th, td { background: transparent; border-color: var(--pn-line) !important; color
 
 @media (hover: hover) {
   .btn:hover, .pn-toggle:hover, .filter-btn:hover { animation: pn-jelly .55s ease-out; }
-  .nav-list .nav-list-item .nav-list-link:hover { animation: pn-swing .6s ease-out; transform-origin: 20px 50%; }
+  .nav-list .nav-list-item .nav-list-link:hover { animation: pn-swing .6s ease-out; transform-origin: var(--ax, 60px) 50%; }
   .nav-list .nav-list-item .nav-list-link.active:hover { animation: pn-jelly-soft .5s ease-out; transform-origin: center; }
   .site-title:hover .pn-title { animation: pn-jelly-soft .5s ease-out; }
   .pn-card:hover { translate: 0 -6px; }

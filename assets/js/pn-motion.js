@@ -16,7 +16,16 @@
     return { x: a.left - b.left + nav.scrollLeft, y: a.top - b.top + nav.scrollTop, w: a.width, h: a.height };
   }
 
+  /* The label rocks around a point a third of the way along its text. */
+  function pivot(link) {
+    var r = document.createRange();
+    r.selectNodeContents(link);
+    var t = r.getBoundingClientRect(), a = link.getBoundingClientRect();
+    link.style.setProperty('--ax', Math.round(t.left - a.left + t.width / 3) + 'px');
+  }
+
   function move(link) {
+    pivot(link);
     var to = spot(link);
     var now = pill.getBoundingClientRect(), box = nav.getBoundingClientRect();
     var d = now.top + now.height / 2 - box.top + nav.scrollTop - (to.y + to.h / 2);

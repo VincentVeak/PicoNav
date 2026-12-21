@@ -2592,6 +2592,10 @@
         {
           "version": "2.0",
           "description": "The first card used each battle is not shuffled to the bottom of the deck"
+        },
+        {
+          "version": "2.1",
+          "description": "The card in slot 1 of your equipped deck always starts in your hand"
         }
       ]
     },
@@ -2808,7 +2812,7 @@
       "history": [
         {
           "version": "2.0",
-          "description": "Your healing is reduced by 15% per level"
+          "description": "Your healing is reduced by 25% per level"
         }
       ]
     },
@@ -2819,7 +2823,7 @@
       "history": [
         {
           "version": "2.0",
-          "description": "Your critical hit rate is reduce by 5% each level"
+          "description": "Your critical hit rate is reduced by 10% each level"
         }
       ]
     },

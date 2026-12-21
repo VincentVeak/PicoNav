@@ -1,5 +1,7 @@
 ---
 layout: page
+title: Downloads
+nav_order: 2.5
 icon: fas fa-book
 order: 6
 ---

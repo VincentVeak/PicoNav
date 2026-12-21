@@ -42,7 +42,7 @@ To turn your PicoNav on, hold the A button for 2 seconds.
 
 The PicoNav has only two buttons, A and B. They work the same way in almost every menu:
 
-<img src="/assets/images/manual/Buttons.png" alt="A drawing of the PicoNav. The A button is on top and the B button is below it" style="width: 33%;">
+<div class="pn-buttons" role="img" aria-label="A drawing of the PicoNav. The A button is on top and the B button is below it"><img src="/assets/images/brand/piconav-flat.svg" alt=""><span>A Button</span><span>B Button</span></div>
 
 | Button | What it does |
 |--------|--------------|
@@ -276,7 +276,7 @@ Your regular cards and decks are safe and come back when the run ends. Your item
 
 ### During a run
 
-- Floors don't cost any STAM, but the 30 minute timer still applies.
+- Each floor costs 5 STAM and takes 30 minutes, just like a regular venture.
 - Each win has a 20% chance to drop a card and a 20% chance to drop gear. Cards you find join your run and unlock in your main collection too.
 - Every 10th floor is a **boss** with higher stats. Regular opponents get stronger after each one.
 
