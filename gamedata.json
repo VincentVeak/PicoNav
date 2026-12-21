@@ -16,6 +16,18 @@
       "icon": "Card Icons_All_00.png",
       "history": [
         {
+          "version": "2.1",
+          "aspect": "Fire",
+          "series": "Fire",
+          "power": 50,
+          "tags": [
+            "Fire",
+            "Burst Damage",
+            "DOT"
+          ],
+          "description": "Adds a Fire counter that deals 12.5% damage per turn"
+        },
+        {
           "version": "2.0",
           "aspect": "Fire",
           "series": "Fire",
@@ -44,7 +56,7 @@
             "Earth",
             "Defense"
           ],
-          "description": "Adds an Earth counter that reduces damage by 20%. Maximum of 3 stacks"
+          "description": "Adds an Earth counter on the user. Each stack gives +20% defense, up to 3 stacks"
         }
       ]
     },
@@ -137,9 +149,10 @@
           "power": 40,
           "tags": [
             "Water",
-            "Arena"
+            "Arena",
+            "Counter Replacement"
           ],
-          "description": "Adds a Rain counter to the arena that replaces non-Water aspect counters at the end of turn"
+          "description": "Adds a Rain counter to the arena that turns every counter except Water, Ice, Mist and Life Steal into Water at the end of each turn"
         }
       ]
     },
@@ -150,6 +163,16 @@
       "icon": "Card Icons_All_07.png",
       "history": [
         {
+          "version": "2.1",
+          "aspect": "Neutral",
+          "series": "Neutral",
+          "power": 60,
+          "tags": [
+            "Neutral"
+          ],
+          "description": "Ignores the defense bonus from Earth counters on the opponent"
+        },
+        {
           "version": "2.0",
           "aspect": "Neutral",
           "series": "Neutral",
@@ -157,7 +180,7 @@
           "tags": [
             "Neutral"
           ],
-          "description": "Ignore the effects of counters from both players"
+          "description": "Ignores the defense bonus from Earth counters on the opponent"
         }
       ]
     },
@@ -206,6 +229,16 @@
       "icon": "Card Icons_All_10.png",
       "history": [
         {
+          "version": "2.1",
+          "aspect": "Fire",
+          "series": "Fire",
+          "power": 25,
+          "tags": [
+            "Fire"
+          ],
+          "description": "Removes Fire counter on self to deal 5x damage"
+        },
+        {
           "version": "2.0",
           "aspect": "Fire",
           "series": "Fire",
@@ -242,6 +275,18 @@
       "icon": "Card Icons_All_12.png",
       "history": [
         {
+          "version": "2.1",
+          "aspect": "Neutral",
+          "series": "Neutral",
+          "power": 0,
+          "tags": [
+            "Neutral",
+            "Defense",
+            "Priority"
+          ],
+          "description": "Priority move. Prevent all damage and effects aimed at the user from the opponent's next move."
+        },
+        {
           "version": "2.0",
           "aspect": "Neutral",
           "series": "Neutral",
@@ -269,7 +314,7 @@
           "tags": [
             "Earth"
           ],
-          "description": "Damage is multiplied by the number of Earth counters on the user"
+          "description": "Deals +1x damage per Earth stack on the user (up to 4x)"
         }
       ]
     },
@@ -306,7 +351,7 @@
             "Lightning",
             "Heal"
           ],
-          "description": "Removes Lightning counters from opponent to deal 3x damage and heal damage dealt"
+          "description": "Removes the Lightning counter on the user to deal 3x damage and heal HP equal to the damage dealt"
         }
       ]
     },
@@ -341,7 +386,8 @@
           "power": 25,
           "tags": [
             "Lightning",
-            "Arena"
+            "Arena",
+            "Counter Replacement"
           ],
           "description": "Adds a Storm counter to the arena that adds or increases Lightning on both players"
         }
@@ -416,7 +462,8 @@
           "power": 50,
           "tags": [
             "Fire",
-            "Arena"
+            "Arena",
+            "Counter Replacement"
           ],
           "description": "Adds a Blaze counter to the arena that replaces both player counters with Fire counters at the end of turn"
         }
@@ -455,7 +502,7 @@
             "Neutral",
             "Defense"
           ],
-          "description": "Place an Aegis counter that prevents all damage 50 base power and below"
+          "description": "Places an Aegis counter on the user that blocks any attack of 50 power or less after multipliers. The counter stays"
         }
       ]
     },
@@ -491,7 +538,8 @@
           "tags": [
             "Water",
             "Defense",
-            "Arena"
+            "Arena",
+            "Counter Replacement"
           ],
           "description": "Places a Wall counter on the Arena that nullifies any damage from the next three attacks from any player"
         }
@@ -529,7 +577,8 @@
           "power": 40,
           "tags": [
             "Earth",
-            "Arena"
+            "Arena",
+            "Counter Replacement"
           ],
           "description": "Add a Sandstorm counter to the arena that deals 12.5% per turn to each player without an Earth or Nature counter"
         }
@@ -548,7 +597,8 @@
           "power": 0,
           "tags": [
             "Neutral",
-            "Arena"
+            "Arena",
+            "Counter Replacement"
           ],
           "description": "Place a Reversal arena counter that allows the slower Pico to attack first"
         }
@@ -591,7 +641,7 @@
             "Heal",
             "Counter Removal"
           ],
-          "description": "Remove opponent counter and heal 12.5% of max HP. Doubles damage if counter is removed"
+          "description": "If the opponent has a counter, removes it for 2x damage and heals 12.5% of max HP"
         }
       ]
     },
@@ -601,6 +651,18 @@
       "name": "Life Leech",
       "icon": "Card Icons_All_31.png",
       "history": [
+        {
+          "version": "2.1",
+          "aspect": "Earth",
+          "series": "Nature",
+          "power": 45,
+          "tags": [
+            "Earth",
+            "Nature",
+            "Heal"
+          ],
+          "description": "Heals 50% of the damage dealt. Damage is doubled if the user has a Nature counter"
+        },
         {
           "version": "2.0",
           "aspect": "Earth",
@@ -629,7 +691,7 @@
           "tags": [
             "Earth"
           ],
-          "description": "Removes one Earth stack on the user. Damage is multiplied for each turn that has passed this battle"
+          "description": "If the user has an Earth counter, deals 1x damage per turn passed and removes one Earth stack. A stack is only removed at 2 or more stacks; the last stack always stays"
         }
       ]
     },
@@ -643,7 +705,7 @@
           "version": "2.0",
           "aspect": "Water",
           "series": "Water",
-          "power": 2,
+          "power": 20,
           "tags": [
             "Water",
             "Heal"
@@ -684,7 +746,7 @@
           "tags": [
             "Water"
           ],
-          "description": "Turns a Water counter on the opponent to an Ice counter, which blocks the effect of the next move"
+          "description": "Turns a Water counter on the opponent into Ice. A Pico with Ice skips its next move, then the Ice melts"
         }
       ]
     },
@@ -709,28 +771,9 @@
     },
     {
       "index": 37,
-      "id": "undertow",
-      "name": "Undertow",
-      "icon": "Card Icons_All_37.png",
-      "history": [
-        {
-          "version": "2.0",
-          "aspect": "Water",
-          "series": "Water",
-          "power": 30,
-          "tags": [
-            "Water",
-            "Counter Replacement"
-          ],
-          "description": "Replace existing opponent's counter to Water counter for 2x damage if replaced"
-        }
-      ]
-    },
-    {
-      "index": 38,
       "id": "life-steal",
       "name": "Life Steal",
-      "icon": "Card Icons_All_38.png",
+      "icon": "Card Icons_All_37.png",
       "history": [
         {
           "version": "2.0",
@@ -742,6 +785,25 @@
             "Heal"
           ],
           "description": "Turn a Water counter on the user to a Life Steal counter, which heals HP equal to damage dealt"
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "id": "undertow",
+      "name": "Undertow",
+      "icon": "Card Icons_All_38.png",
+      "history": [
+        {
+          "version": "2.0",
+          "aspect": "Neutral",
+          "series": "Neutral",
+          "power": 30,
+          "tags": [
+            "Neutral",
+            "Counter Replacement"
+          ],
+          "description": "Replace existing opponent's counter to Water counter for 2x damage if replaced"
         }
       ]
     },
@@ -761,7 +823,7 @@
             "Steam",
             "Fire"
           ],
-          "description": "Turn ALL Water counters to Fire counters"
+          "description": "Turns a Water counter on the opponent into a Fire counter"
         }
       ]
     },
@@ -781,7 +843,7 @@
             "Steam",
             "Defense"
           ],
-          "description": "Turns a Water counter on the user to a Mist counter, which blocks the damage of the next incoming move"
+          "description": "Turns a Water or Fire counter on the user into a Mist counter, which blocks the damage of the next incoming move"
         }
       ]
     },
@@ -800,7 +862,7 @@
             "Wind",
             "Buff"
           ],
-          "description": "Turn a Wind Counter on the user into a Luck Counter that increases crit chance by 25%"
+          "description": "Turn a Wind Counter on the user into a Luck Counter that sets the crit chance to 25%"
         }
       ]
     },
@@ -817,7 +879,9 @@
           "power": 30,
           "tags": [
             "Wind",
-            "Counter Removal"
+            "Counter Removal",
+            "Arena",
+            "Counter Replacement"
           ],
           "description": "Adds/Replaces a Gust counter to the arena. Removes non-Wind counters on players at the end of turn"
         }
@@ -848,6 +912,16 @@
       "name": "Force Rush",
       "icon": "Card Icons_All_44.png",
       "history": [
+        {
+          "version": "2.1",
+          "aspect": "Wind",
+          "series": "Wind",
+          "power": 120,
+          "tags": [
+            "Wind"
+          ],
+          "description": "Damage is divided by number of turns that passed and grants a Wind counter"
+        },
         {
           "version": "2.0",
           "aspect": "Wind",
@@ -893,7 +967,7 @@
           "tags": [
             "Wind"
           ],
-          "description": "Damage is multiplied by the number of times this ability was used this game"
+          "description": "Damage is multiplied by the number of times Pressure has been used this battle by either Pico"
         }
       ]
     },
@@ -903,6 +977,17 @@
       "name": "Insult",
       "icon": "Card Icons_All_47.png",
       "history": [
+        {
+          "version": "2.1",
+          "aspect": "Neutral",
+          "series": "Neutral",
+          "power": 0,
+          "tags": [
+            "Neutral",
+            "Debuff"
+          ],
+          "description": "Lower the opponent's defense stage by 2"
+        },
         {
           "version": "2.0",
           "aspect": "Neutral",
@@ -947,7 +1032,8 @@
           "power": 0,
           "tags": [
             "Neutral",
-            "Arena"
+            "Arena",
+            "Counter Replacement"
           ],
           "description": "Place a Blood Moon arena counter that turns healing into damage"
         }
@@ -1039,6 +1125,17 @@
       "icon": "Card Icons_All_54.png",
       "history": [
         {
+          "version": "2.1",
+          "aspect": "Neutral",
+          "series": "Neutral",
+          "power": 0,
+          "tags": [
+            "Neutral",
+            "Utility"
+          ],
+          "description": "Increases the Attack and Speed of the user by one stage, but decreases the defense by one stage"
+        },
+        {
           "version": "2.0",
           "aspect": "Neutral",
           "series": "Neutral",
@@ -1067,6 +1164,371 @@
             "Counter Replacement"
           ],
           "description": "Replace the current counter on the user with a Wind counter"
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "id": "fury",
+      "name": "Fury",
+      "icon": "Card Icons_All_56.png",
+      "history": [
+        {
+          "version": "2.1",
+          "aspect": "Fire",
+          "series": "Fire",
+          "power": 30,
+          "tags": [
+            "Fire",
+            "Burst Damage"
+          ],
+          "description": "Deals +1x damage for every 25% of the user's HP lost (up to 4x at 75% or more)"
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "id": "guillotine",
+      "name": "Guillotine",
+      "icon": "Card Icons_All_57.png",
+      "history": [
+        {
+          "version": "2.1",
+          "aspect": "Neutral",
+          "series": "Neutral",
+          "power": 25,
+          "tags": [
+            "Neutral",
+            "Burst Damage"
+          ],
+          "description": "Deals 3x damage if the opponent is below 30% HP"
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "id": "pilfer",
+      "name": "Pilfer",
+      "icon": "Card Icons_All_58.png",
+      "history": [
+        {
+          "version": "2.1",
+          "aspect": "Neutral",
+          "series": "Neutral",
+          "power": 25,
+          "tags": [
+            "Neutral",
+            "Buff",
+            "Debuff"
+          ],
+          "description": "Lowers the opponent's attack by 1 stage and raises the user's attack by 1 stage"
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "id": "turnabout",
+      "name": "Turnabout",
+      "icon": "Card Icons_All_59.png",
+      "history": [
+        {
+          "version": "2.1",
+          "aspect": "Neutral",
+          "series": "Neutral",
+          "power": 0,
+          "tags": [
+            "Neutral",
+            "Utility"
+          ],
+          "description": "Inverts all stat stage changes on both Picos"
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "id": "bulwark",
+      "name": "Bulwark",
+      "icon": "Card Icons_All_60.png",
+      "history": [
+        {
+          "version": "2.1",
+          "aspect": "Neutral",
+          "series": "Neutral",
+          "power": 20,
+          "tags": [
+            "Neutral",
+            "Buff",
+            "Debuff"
+          ],
+          "description": "Raises the user's defense by 1 stage and lowers the opponent's defense by 1 stage"
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "id": "momentum",
+      "name": "Momentum",
+      "icon": "Card Icons_All_61.png",
+      "history": [
+        {
+          "version": "2.1",
+          "aspect": "Wind",
+          "series": "Wind",
+          "power": 25,
+          "tags": [
+            "Wind",
+            "Buff",
+            "Burst Damage"
+          ],
+          "description": "Deals 1x damage plus 1x per speed stage of the user, then raises the user's speed by 1 stage"
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "id": "slipstream",
+      "name": "Slipstream",
+      "icon": "Card Icons_All_62.png",
+      "history": [
+        {
+          "version": "2.1",
+          "aspect": "Wind",
+          "series": "Wind",
+          "power": 40,
+          "tags": [
+            "Wind",
+            "Burst Damage"
+          ],
+          "description": "Deals 2x damage if the user is faster"
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "id": "sprint",
+      "name": "Sprint",
+      "icon": "Card Icons_All_63.png",
+      "history": [
+        {
+          "version": "2.1",
+          "aspect": "Wind",
+          "series": "Wind",
+          "power": 20,
+          "tags": [
+            "Wind",
+            "Buff"
+          ],
+          "description": "Raises the user's speed by 1 stage and adds a Wind counter on the user"
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "id": "blitz",
+      "name": "Blitz",
+      "icon": "Card Icons_All_64.png",
+      "history": [
+        {
+          "version": "2.1",
+          "aspect": "Wind",
+          "series": "Wind",
+          "power": 10,
+          "tags": [
+            "Wind",
+            "Burst Damage"
+          ],
+          "description": "Deals +2x damage per speed stage of the user, then resets the user's speed to 0. At negative speed it deals no damage and heals the opponent 10% of max HP per negative stage"
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "id": "coin-flip",
+      "name": "Coin Flip",
+      "icon": "Card Icons_All_65.png",
+      "history": [
+        {
+          "version": "2.1",
+          "aspect": "Neutral",
+          "series": "Neutral",
+          "power": 45,
+          "tags": [
+            "Neutral",
+            "Burst Damage"
+          ],
+          "description": "50% chance to deal 2x or 0x damage"
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "id": "dice-roll",
+      "name": "Dice Roll",
+      "icon": "Card Icons_All_66.png",
+      "history": [
+        {
+          "version": "2.1",
+          "aspect": "Neutral",
+          "series": "Neutral",
+          "power": 25,
+          "tags": [
+            "Neutral",
+            "Burst Damage"
+          ],
+          "description": "Hits 1 to 6 times at random"
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "id": "roulette",
+      "name": "Roulette",
+      "icon": "Card Icons_All_67.png",
+      "history": [
+        {
+          "version": "2.1",
+          "aspect": "Neutral",
+          "series": "Neutral",
+          "power": 20,
+          "tags": [
+            "Neutral",
+            "Counter Replacement"
+          ],
+          "description": "Puts a random counter on both Picos"
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "id": "mirror",
+      "name": "Mirror",
+      "icon": "Card Icons_All_68.png",
+      "history": [
+        {
+          "version": "2.1",
+          "aspect": "Neutral",
+          "series": "Neutral",
+          "power": 0,
+          "tags": [
+            "Neutral",
+            "Utility"
+          ],
+          "description": "Copies the opponent's counter onto the user"
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "id": "siphon",
+      "name": "Siphon",
+      "icon": "Card Icons_All_69.png",
+      "history": [
+        {
+          "version": "2.1",
+          "aspect": "Neutral",
+          "series": "Neutral",
+          "power": 20,
+          "tags": [
+            "Neutral",
+            "Counter Removal"
+          ],
+          "description": "Steals the opponent's counter for the user"
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "id": "cryofreeze",
+      "name": "Cryofreeze",
+      "icon": "Card Icons_All_70.png",
+      "history": [
+        {
+          "version": "2.1",
+          "aspect": "Water",
+          "series": "Water",
+          "power": 0,
+          "tags": [
+            "Water",
+            "Heal",
+            "Counter Replacement"
+          ],
+          "description": "Places an Ice counter on the user and heals 50% of max HP."
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "id": "big-bomb",
+      "name": "Big Bomb",
+      "icon": "Card Icons_All_71.png",
+      "history": [
+        {
+          "version": "2.1",
+          "aspect": "Neutral",
+          "series": "Neutral",
+          "power": 0,
+          "tags": [
+            "Neutral",
+            "Burst Damage"
+          ],
+          "description": "Places a Big Bomb on an opponent with no counter. After 3 turns or hit from a Fire move, it explodes as a 250-power hit"
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "id": "eclipse",
+      "name": "Eclipse",
+      "icon": "Card Icons_All_72.png",
+      "history": [
+        {
+          "version": "2.1",
+          "aspect": "Neutral",
+          "series": "Neutral",
+          "power": 0,
+          "tags": [
+            "Neutral",
+            "Utility"
+          ],
+          "description": "Heals the opponent 35% of their max HP"
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "id": "moonstrike",
+      "name": "Moonstrike",
+      "icon": "Card Icons_All_73.png",
+      "history": [
+        {
+          "version": "2.1",
+          "aspect": "Neutral",
+          "series": "Neutral",
+          "power": 25,
+          "tags": [
+            "Neutral",
+            "Burst Damage"
+          ],
+          "description": "Deals 3x damage if Blood Moon is on the arena"
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "id": "moonlight",
+      "name": "Moonlight",
+      "icon": "Card Icons_All_74.png",
+      "history": [
+        {
+          "version": "2.1",
+          "aspect": "Neutral",
+          "series": "Neutral",
+          "power": 0,
+          "tags": [
+            "Neutral",
+            "Heal"
+          ],
+          "description": "Adds a Moonlight counter that heals 50% of max HP after 2 turns"
         }
       ]
     }

@@ -21,12 +21,14 @@ Complete guide to using your PicoNav device.
 7. [Inventory](#inventory)
 8. [Deck](#deck)
 9. [Venture](#venture)
-10. [Shop](#shop)
-11. [Wardrobe](#wardrobe)
-12. [Sleep](#sleep)
-13. [Options](#options)
-14. [Basics of Battle](#basics-of-battle)
-15. [Using the PicoNav Update Tool (PNUT)](#using-the-piconav-update-tool-pnut)
+10. [Activities](#activities)
+11. [Petting your Pico](#petting-your-pico)
+12. [Shop](#shop)
+13. [Wardrobe](#wardrobe)
+14. [Sleep](#sleep)
+15. [Options](#options)
+16. [Basics of Battle](#basics-of-battle)
+17. [Using the PicoNav Update Tool (PNUT)](#using-the-piconav-update-tool-pnut)
 
 ---
 
@@ -46,6 +48,8 @@ These buttons can be pressed and held to perform various actions throughout the 
 - **Pressing the B button** will confirm menus
 - **Holding the A button** will typically return or cancel
 - **Holding the B button** will provide more information
+
+Left-handed? Turn on **LEFT HAND** in the [Options](#options) menu to flip the screen upside down and swap the A and B buttons.
 
 ## Charging your PicoNav
 
@@ -98,7 +102,7 @@ Each status meter goes from 0 - 100% has an indicator below that will give your 
 | 50% - 31%       | 0.90x      |
 | 30% - 0%        | 0.75x      |
 
-**MOOD** - Your Pico's happiness affects its **Attack** stat. This status increases while not venturing in a dungeon as Picos are not very fond of work. Being awake while not venturing will increase mood at an accelerated rate. This status decreases when venturing into a dungeon or by losing a battle.
+**MOOD** - Your Pico's happiness affects its **Attack** stat. Mood recovers on its own only while your Pico is asleep (and not on a venture). While awake it holds steady, so [petting your Pico](#petting-your-pico), playing [Hide & Seek](#hide--seek), and treats like Tasty Cake are the ways to cheer it up during the day. This status decreases when venturing into a dungeon or by losing a battle.
 
 **FOOD** - Your Pico's hunger affects its **Defense** stat. This status naturally decreases over time and is increased by feeding it. Sweet Fruit is the primary way of feeding your Pico and can be farmed or purchased from the shop. When the FOOD meter is completely depleted, your Pico will begin to lose health over time until they hit 1HP.
 
@@ -168,11 +172,7 @@ In this menu, you can also see how many copies of a card you have in the deck if
 
 ## Venture
 
-The Venture Menu is where is your Pico can travel to different locations. In this menu you can access the Farm or begin a venture into a dungeon.
-
-### Farm Menu
-
-In the Farm Menu you may plant one of three different crops to harvest at a later time. Each crop takes 8 hours of real world time to fully bloom for harvesting. When a crop is ready for harvesting, an icon will appear in the main menu and the notification LED will pulse turquoise. Once harvested, you will be granted a random quantity of 1-3 stacks of the harvested item.
+The Venture Menu is where your Pico can begin a venture into a dungeon.
 
 ### Venture Menu
 
@@ -180,7 +180,7 @@ In the Farm Menu you may plant one of three different crops to harvest at a late
 
 In order to begin your quest for loot and progression, a venture must be started. In this menu players can see their next opponent as well as the first two available cards in the opponent's deck. Pressing and holding the B button will give more information about the first card.
 
-Each venture consumes 5 stamina points and places your Pico in the "Venturing" state where a timer ticks down in the main menu. The default time for a venture is 30 minutes and once ready, pressing either the A or B button will initiate a battle.
+Each venture consumes 5 stamina points and places your Pico in the "Venturing" state where a timer ticks down in the main menu while your Pico travels to the dungeon. The default time for a venture is 30 minutes. When the timer runs out, the main menu shows **BATTLE** and the notification LED glows rainbow; press B to begin the battle. Once the battle is over, you can start your next venture right away.
 
 While in the Venturing state, Picos may not sleep. You may return to the Venture Menu to cancel your current venture if necessary, though stamina points will not be refunded.
 
@@ -196,6 +196,45 @@ Once players clear all 30 main floor dungeons, a new option unlocks in the Ventu
 - Player Inventory, Gems (but not cards), and Wardrobe are still fully accessible between modes
 
 Once a player is KO'd, they will be removed from the Deep Dungeon and return to the main Venture mode will all of their original cards in their collection.
+
+## Activities
+
+The Activities menu is where minigames and other things to do with your Pico live. A **\*** next to ACTIVITIES means something in it is ready to reward you.
+
+- **FARM** - Plant one of three different crops to harvest at a later time. Each crop takes 8 hours of real world time to fully bloom for harvesting. When a crop is ready for harvesting, an icon will appear in the main menu and the notification LED will pulse turquoise. Once harvested, you will be granted a random quantity of 1-3 stacks of the harvested item.
+- **HIDE & SEEK** - Your Pico hides in one of eight grass patches and you get two tries to find it (see below).
+- **SLOTS** and **BLACKJACK** - Try your luck with your credits.
+- **BACKGROUNDS** - Choose the scene behind your Pico. Unlocks with the Deep Dungeon.
+- **TRAINING** - A practice battle against a training dummy (see below).
+
+### Hide & Seek
+
+Your Pico hides in one of eight grass patches, and you have two tries to find it. If you pick the wrong patch, a hint shows whether your Pico is right next to it. Finding your Pico gives:
+
+- **MOOD +20**
+- **SELF SPD +1** at the start of your next battle
+
+This reward can be earned once every 2 hours. When it's ready, a **\*** appears next to ACTIVITIES and HIDE & SEEK. You can still play while it's recharging, just without the reward. Every so often your Pico finds an item while hiding, too!
+
+### Training
+
+Training is a practice battle against a training dummy, perfect for trying out cards and decks. It's always available.
+
+- You battle with your equipped deck and current stats.
+- The dummy never attacks, and both Picos are healed to full every turn, so nobody can lose.
+- Nothing is gained or lost: no credits, drops, stamina, mood, or injuries, and your next-battle bonuses from petting and Hide & Seek are saved for a real battle.
+- To leave, hold both the A and B buttons and choose **LEAVE?**
+
+## Petting your Pico
+
+Hold the B button on the main menu to pet your Pico. It walks over (press B to skip the walk), and then each press of B gives it a pat. Fill the meter with 10 pats and your Pico will cheer. Press A or B to skip the cheer, or hold A to stop petting at any time.
+
+Once every 2 hours, petting also rewards you with:
+
+- **MOOD +20**
+- **SELF ATK +1** at the start of your next battle
+
+When this reward is ready, your Pico flashes a heart now and then on the main menu. You can pet your Pico whenever you like; it just won't give the reward again until the 2 hours are up.
 
 ## Shop
 
@@ -246,9 +285,13 @@ This option is used in conjunction with the PicoNav Update Tool (PNUT) to back u
 
 This option is used in conjunction with the PicoNav Update Tool (PNUT) to restore your save file from your PC back to our PicoNav with a compatible software version. For more information, please refer to the PNUT usage section.
 
+### Left Hand
+
+Turn this on to play with the PicoNav in your left hand. The screen turns upside down and the A and B buttons swap, everywhere in the game. To power on, hold the button that is A in your current mode.
+
 ### Power Off
 
-This setting powers the PicoNav off until the A button is pressed again.
+This setting powers the PicoNav off. To turn it back on, hold the A button for 2 seconds.
 
 ### Reset All
 
@@ -277,6 +320,8 @@ At the start of the battle players will choose the card they wish to use. During
 - **Holding the A button** changes context from Card view to Counter view.
 - **Holding the B button** gives more information about the particular card or counter selected and their effects
 - **Holding both the A and B buttons** gives you the option to concede the battle. Conceding is still considered a loss and your Pico's mood will decrease as well as lose some credits, but you will not have to worry about the injury timer or losing more HP.
+
+Bonuses you earned before the battle, such as **SELF ATK +1** from petting or **SELF SPD +1** from Hide & Seek, are shown and applied at the very start of your next battle (including Deep Dungeon battles). They stack with each other and are used up by that battle.
 
 Once the card has been selected, the faster Pico attacks first. Some cards have priority assigned to them, which increases the speed calculation for the turn and will often times go first. The turn order goes as follows:
 
